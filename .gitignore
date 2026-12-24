@@ -1,0 +1,6 @@
+__pycache__/
+saves/
+captures/
+.vscode/
+Thumbs.db
+Desktop.ini
